@@ -1,0 +1,15 @@
+id,car_title,car_manufacturer,car_model,car_version,car_color,car_photo
+13,Ford EcoSport 2017,Ford,EcoSport,Titanium,Red,car/car_images/ford_ecosport_2017.jpg
+6,Honda City 2018,Honda,City,VX CVT,Black,car/car_images/honda_city_2018.jpg
+2,Honda Civic,Honda,Civic,,,
+14,Hyundai Creta 2020,Hyundai,Creta,S Manual,Silver,car/car_images/hyundai_creta_2020.jpg
+5,Hyundai i20 2020,Hyundai,i20,Asta Optional,Silver,car/car_images/hyundai_i20_2020.jpg
+7,Mahindra Bolero 2017,Mahindra,Bolero,B4 BS III,Red,car/car_images/mahindra_bolero_2017.jpg
+15,Mahindra XUV500 2019,Mahindra,XUV500,W5,White,car/car_images/mahindra_xuv500_2019_ZOSyROn.jpg
+4,Maruti Swift 2019,Maruti Suzuki,Swift,ZXi Plus,White,car/car_images/maruti_swift_2019.jpg
+10,Maruti Vitara Brezza 2021,Maruti Suzuki,Vitara Brezza,VXi,White,car/car_images/maruti_vitara_brezza_2021.jpg
+9,Renault Kwid 2020,Renault,Kwid,RXT,Orange,car/car_images/renault_kwid_2020_DzwsivG.jpg
+11,Skoda Rapid 2019,Skoda,Rapid,Ambition MT,Silver,car/car_images/skoda_rapid_2019_amQFKkO.jpg
+8,Tata Tiago 2019,Tata,Tiago,XT CNG,Blue,car/car_images/tata_tiago_2019.jpg
+1,Toyota Camry,Toyota,Camry,,,
+12,Volkswagen Polo 2018,Volkswagen,Polo,Comfortline,Black,car/car_images/volkswagen_polo_2018_EAKogWk.jpg
